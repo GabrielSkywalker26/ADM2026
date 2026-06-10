@@ -1,0 +1,18 @@
+default_platform(:android)
+
+platform :android do
+  desc "Ejecuta todos los tests"
+  lane :test do
+    gradle(task: "test")
+  end
+
+  desc "Realiza el analisis de vulnerabilidades"
+  lane :security do
+    gradle(task: "dependencyCheckAnalyze")
+  end
+
+  desc "Construye la version de debug"
+  lane :build_debug do
+    gradle(task: "assembleDebug")
+  end
+end

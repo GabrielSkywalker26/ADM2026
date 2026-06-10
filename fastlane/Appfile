@@ -1,0 +1,2 @@
+json_key_file("") # Ruta al archivo JSON de Google Play si fuera necesario
+package_name("com.adm.perros2026")
