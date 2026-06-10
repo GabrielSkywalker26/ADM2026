@@ -69,3 +69,7 @@ Usando Gradle
 - Tests Unitarios: ./gradlew test
 - Tests Instrumentados: ./gradlew connectedAndroidTest
 - Análisis de Vulnerabilidades: ./gradlew dependencyCheckAnalyze
+
+
+Link del Drive para visualizar presentación, mockups y video demostrativo:
+https://drive.google.com/drive/folders/1U4idec7fIgl3LyR2TImOIC2LuZD4R4xx?usp=sharing
